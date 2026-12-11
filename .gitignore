@@ -1,0 +1,27 @@
+# Vendor and licensed dependencies must be supplied locally
+/ip/
+/rtl/camera/
+/rtl/tutorial/
+/rtl/frame_ddr3/
+/rtl/hdmi/
+/rtl/pll_80m.v
+/rtl/uart_tx.v
+
+# Pango/PDS generated products
+/proj*/
+/generate_bitstream/
+/deliver_*/
+*.sbit
+*.sfc
+*.pds
+*.log
+
+# Local tool and license artifacts
+*.lic
+/license/
+
+# Python and simulation products
+__pycache__/
+*.pyc
+*.vvp
+*.vcd
